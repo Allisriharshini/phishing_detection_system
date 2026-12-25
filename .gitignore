@@ -1,0 +1,5 @@
+venv/
+.idea/
+__pycache__/
+*.pyc
+Phishing detection system through hybrid machine learning based on url/
